@@ -10,8 +10,8 @@
     //   ADICIONE SUAS KEYS VÁLIDAS AQUI
     const VALID_KEYS = [
         "PUDIM-XXXX-YYYY-ZZZZ",
-        "SOLWCE-ABCD-1234-EFGH",
-        "SOLWCE-9999-FREE-2025"
+        "PUDIM-ABCD-1234-EFGH",
+        "PUDIM-9999-FREE-2025"
     ];
     // =============================================
 
